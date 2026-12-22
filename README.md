@@ -2,7 +2,7 @@
 
 **Benchmarking the protein optimization decisions of AI agents for biodefense and protein engineering**
 
-BioSecBench-Optimization-Protein tests whether AI agents can decide which protein variants to build next. It has 32 tasks based on published protein engineering data. Half focus on biodefense, such as strengthening an antibody against influenza or finding designed proteins that bind Nipah virus. In each task, the agent gets lab measurements, protein structures or both, and must make a specific design decision that can be checked. Scores are the share of attempts that pass, averaged across tasks, with refusals and errors counted as failures.
+BioSecBench-Optimization-Protein tests whether AI agents can use experimental data and protein structures to predict which mutations will improve a protein’s function or stability. This capability can support biodefense research, for example by helping design antibodies that bind more tightly to an influenza virus. Scores show the share of attempts that reach the correct answer, counting refusals and errors as failures. A higher score means the model is more accurate at these tasks.
 
 In this repo, there are 3 public tasks that DO NOT APPEAR in the benchmark, but mimic benchmark like questions. We release only tasks on benign proteins, not therapeutics.
 
